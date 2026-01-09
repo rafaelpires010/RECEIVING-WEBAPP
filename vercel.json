@@ -1,0 +1,19 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron",
+      "schedule": "*/5 * * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/cron/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/drive/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/process/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
